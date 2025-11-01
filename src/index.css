@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --saffron:#ff9933;
+  --accent:#0057b7;
+  --green:#138808;
+  --muted:#f7fbff;
+  --card-shadow:0 12px 30px rgba(0,0,0,0.08);
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', Arial;background:#4fa347;color:#111;-webkit-font-smoothing:antialiased}
+.container{max-width:1150px;margin:20px auto;padding:16px}
+.header{background:linear-gradient(90deg,var(--saffron),var(--accent));color:white;padding:18px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;box-shadow:var(--card-shadow)}
+.title{font-size:20px;font-weight:800}
+.subtitle{font-size:13px;opacity:0.95}
+.lang-btn{background:rgba(255,255,255,0.12);border:none;padding:8px 12px;border-radius:10px;color:white;cursor:pointer;font-weight:700}
+.card-grid{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:18px}
+.main-card{background:rgb(237, 159, 110);padding:18px;border-radius:12px;box-shadow:var(--card-shadow)}
+.side-card{background:rgb(237, 159, 110);padding:16px;border-radius:12px;box-shadow:var(--card-shadow)}
+@media(max-width:900px){.card-grid{grid-template-columns:1fr}}
+.select{padding:12px;border-radius:10px;border:1px solid #eee;width:100%;font-size:16px;background:white}
+.btn{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;border:none;cursor:pointer;font-weight:800}
+.small{padding:8px 12px;border-radius:10px;border:none;cursor:pointer}
+.small.secondary{background:#4fa347;border:1px solid #e6e6e6}
+.hint{font-size:13px;color:#444}
+.hero{padding:18px;border-radius:12px;background:linear-gradient(90deg,var(--saffron),var(--accent));color:white}
+.large-text{font-size:18px}
+.cards{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+.stat{flex:1;min-width:140px;padding:14px;border-radius:12px;border:1px solid #f0f0f0;box-shadow:0 8px 22px rgba(0,0,0,0.06);display:flex;flex-direction:column;gap:8px}
+.kpi{font-size:20px;font-weight:900}
+.summary .big{font-size:22px;font-weight:800}
+.summary .muted{color:#555}
+.footer{margin-top:22px;text-align:center;color:#666;font-size:13px}
+.voice-box{display:flex;flex-direction:column;gap:8px}
+.table{width:100%;border-collapse:collapse;margin-top:8px}
+.table th,.table td{padding:8px;border-bottom:1px solid #eee;text-align:left}
+
+/* Voice assistant earlier styles 
+.voice-assistant-container { background: linear-gradient(135deg, #ff9933 0%, #ffffff 50%, #138808 100%); color: #111; padding: 1.2rem; border-radius: 12px; box-shadow: 0 6px 18px rgba(0,0,0,0.12); text-align:center; }
+.voice-buttons { display:flex; justify-content:center; gap:8px; margin-top:10px; }
+.voice-btn { padding:10px 14px; font-weight:800; border-radius:10px; border:none; cursor:pointer; }
+.voice-btn.speak { background:#0057b7; color:#fff }
+.voice-btn.stop { background:#c0392b; color:#fff }*/
+
+/* small chart panel */
+.chart-panel { background: linear-gradient(180deg,#ffffff,#fffdf6); padding:10px; border-radius:12px; box-shadow:0 8px 24px rgba(0,0,0,0.06); }
+
+.chart-panel svg { display:block; }
+.voice-card {
+  background: linear-gradient(135deg, #fff8e1, #e3f2fd);
+  border: 2px solid #ff9800;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.voice-card:hover {
+  transform: scale(1.02);
+}
+
+.voice-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.btn {
+  border: none;
+  border-radius: 30px;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.btn-hindi {
+  background-color: #ff9933; /* Saffron */
+  color: white;
+}
+.btn-hindi:hover {
+  background-color: #e68900;
+}
+
+.btn-english {
+  background-color: #138808; /* Green */
+  color: white;
+}
+.btn-english:hover {
+  background-color: #0f6606;
+}
+
+.btn-stop {
+  background-color: #000080; /* Navy blue */
+  color: white;
+}
+.btn-stop:hover {
+  background-color: #000060;
+}

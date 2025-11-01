@@ -1,0 +1,47 @@
+{
+  "records": [
+    {
+      "state": "Uttar Pradesh",
+      "district": "Prayagraj",
+      "workers_total_current_month": 125000,
+      "households_total_current_month": 42000,
+      "average_wage": 210,
+      "avg_days_per_household": 12.4,
+      "work_given_last_year": 560000,
+      "history": [
+        {"month":"2025-01","workers":120000,"avg_wage":200,"days":11.8},
+        {"month":"2025-02","workers":118000,"avg_wage":205,"days":11.9},
+        {"month":"2025-03","workers":122000,"avg_wage":208,"days":12.1},
+        {"month":"2025-04","workers":125000,"avg_wage":210,"days":12.4}
+      ]
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Bhopal",
+      "workers_total_current_month": 88000,
+      "households_total_current_month": 34000,
+      "average_wage": 220,
+      "avg_days_per_household": 10.2,
+      "work_given_last_year": 410000,
+      "history": [
+        {"month":"2025-01","workers":82000,"avg_wage":215,"days":9.8},
+        {"month":"2025-02","workers":84000,"avg_wage":218,"days":10.0},
+        {"month":"2025-03","workers":86000,"avg_wage":219,"days":10.1}
+      ]
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bengaluru Urban",
+      "workers_total_current_month": 52000,
+      "households_total_current_month": 15000,
+      "average_wage": 230,
+      "avg_days_per_household": 9.1,
+      "work_given_last_year": 210000,
+      "history": [
+        {"month":"2025-02","workers":48000,"avg_wage":225,"days":8.9},
+        {"month":"2025-03","workers":50000,"avg_wage":228,"days":9.0},
+        {"month":"2025-04","workers":52000,"avg_wage":230,"days":9.1}
+      ]
+    }
+  ]
+}
